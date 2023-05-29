@@ -1,3 +1,1 @@
-a
-b
-c
+I'm a sidebar!
